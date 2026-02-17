@@ -69,8 +69,8 @@
 
   // ---------------- Files ----------------
   const FILES = [
-    { name: "DRUM", url: "assets/drum.wav", basePos: -0.55 },
-    { name: "SYNTH", url: "assets/synthesizer.wav", basePos: 0.55 },
+    { name: "DRUM", url: "drum.wav", basePos: -0.55 },
+    { name: "SYNTH", url: "synthesizer.wav", basePos: 0.55 },
   ];
 
   // ---------------- Audio state ----------------
